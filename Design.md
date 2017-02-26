@@ -1,1 +1,1 @@
-- [Editor](design/editor)
+- [Editor](editor)
