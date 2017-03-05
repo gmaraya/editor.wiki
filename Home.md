@@ -1,3 +1,4 @@
 * [[Resources]]
 * [[Design]]
 * [[Architecture]]
+* [[Notes]]
